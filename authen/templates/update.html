@@ -1,0 +1,30 @@
+{% extends 'main.html' %}
+{% load static %}
+{% block content %}
+
+{% block style %}
+<link rel="stylesheet" href="{% static 'update.css' %}">
+    {% endblock %}
+
+<h1>update</h1>
+<center>
+<div id="form">
+<form action="" method="POST">
+    {% csrf_token %}
+    <label for="">First_name</label>
+    <input type="text" name="First_name" value="{{request.user.first_name}}"><br><br>
+    
+    <label for="">Last_name</label>
+    <input type="text" name="Last_name" value="{{request.user.last_name}}"><br><br>
+    
+
+    <label for="">Email</label>
+    <input type="email" name="email"  value="{{request.user.email}}"><br><br>
+
+   
+
+    <input type="submit" value="register">
+</form>
+</div>
+</center>
+{% endblock %}

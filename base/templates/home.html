@@ -1,0 +1,47 @@
+{% extends 'main.html' %}
+{% load static %}
+{% block content %}
+
+{% block style %}
+<link rel="stylesheet" href="{% static 'home.css' %}">
+{% endblock %}
+
+
+
+{% for i in catagory %}
+
+
+<div id="form">
+<form action="">
+    <input type="submit" value="{{i}}" name="catagory">
+</form>
+</div>
+
+
+{% endfor %}
+
+
+<div id="data">
+
+<center><a href="{% url 'home' %}" class="all-products"> ALL PRODUCTS</a></center>
+{% if no_match %}
+<h1>no product found...!</h1>
+{% endif %}
+<center>
+{% if trending %}
+    <h1>Trending.....!</h1>
+{% endif %}
+{% if offer %}
+    <h1>offer.....!</h1>
+{% endif %}
+</center>
+{% for i in data %}
+<div class="details">
+<img src="{{i.image.url}}" height="300px" width="300px">
+<h2>Product Name :{{i.pname}}<br>Description:{{i.pdesc}}<br>Price:{{i.price}} </h2>
+
+<a href="{% url 'addtocart' i.id %}">
+<button type="submit">Add TO CART</button></a>
+</div>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,109 @@
+
+.details{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 30px auto;
+    padding: 20px;
+    width: 90%;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,.1);
+}
+
+.details img{
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.details h2{
+    flex: 1;
+    font-size: 22px;
+    line-height: 1.8;
+    color: #333;
+}
+
+.details a{
+    display: block;
+    margin-top: 20px;
+}
+
+.details button{
+    width: 180px;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    background: royalblue;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.details button:hover{
+    background: #003cb3;
+}
+
+
+#form{
+    display: inline-block;
+    margin: 10px;
+}
+
+#form form{
+    display: inline;
+}
+
+#form input[type="submit"]{
+    width: 140px;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    background: #34b723;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#form input[type="submit"]:hover{
+    background: #3498db;
+    transform: translateY(-2px);
+}
+
+#data{
+
+    color: brown;
+}
+.details{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+.info{
+    flex:1;
+}
+
+.all-products{
+    display: block;
+    width: 220px;
+    margin: 20px auto 30px;
+    padding: 12px 0;
+    background: #2c3e50;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.all-products:hover{
+    background: #3498db;
+    transform: translateY(-2px);
+}

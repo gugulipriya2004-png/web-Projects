@@ -1,0 +1,28 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.form{
+    padding: 40px;
+    background-color: #f2f2f2;
+    height: 400px;
+    width: 400px;
+}
+.form>label{
+    font-size: 18px;
+    font-weight: bold;
+}
+.form>input{
+    margin-top: 10px;
+    
+}
+.form>button{
+    margin-top: 30px;
+    padding: 10px;
+    width: 100%;
+    background-color:green;
+    color: #fff;
+    border: none;
+    cursor:hand;
+}

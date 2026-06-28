@@ -1,0 +1,63 @@
+body{
+    background:#f4f6f9;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+h1{
+    text-align:center;
+    margin:40px 0 20px;
+    color:#2c3e50;
+    font-size:38px;
+}
+
+#form{
+    width:450px;
+    background:#fff;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+label{
+    display:block;
+    text-align:left;
+    font-size:18px;
+    font-weight:bold;
+    color:#333;
+    margin-bottom:8px;
+}
+
+input[type="text"],
+input[type="email"]{
+    width:100%;
+    padding:12px;
+    font-size:16px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    transition:.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus{
+    border-color:royalblue;
+    box-shadow:0 0 8px rgba(65,105,225,.3);
+}
+
+input[type="submit"]{
+    width:100%;
+    padding:14px;
+    margin-top:15px;
+    border:none;
+    border-radius:8px;
+    background:royalblue;
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+input[type="submit"]:hover{
+    background:#1f4fd8;
+}

@@ -1,0 +1,26 @@
+ {% extends 'main.html' %}
+{% load static %}
+{% block content %}
+<div class="cart-count">
+{{cartp_count}}
+</div>
+<center>
+<h1>profile</h1>
+<div id="profile">
+    <h2>{{data.username}}</h2>
+    <h2>{{data.first_name}}</h2>
+    <h2>{{data.last_name}}</h2>
+    <h2>{{data.email}}</h2>
+</div>
+{% block style %}
+<link rel="stylesheet" href="{% static 'profile.css' %}">
+{% endblock %}
+
+<div class="btns">
+<h2></h2>
+<button><a href="{% url 'logout' %}">logout</a></button>
+<br>
+<a href="{% url 'update' %}">UPDATE</a>
+{% endblock %}
+</div>
+</center>
